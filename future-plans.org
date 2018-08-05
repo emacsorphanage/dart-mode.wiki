@@ -1,0 +1,3 @@
+* testing org-mode in wiki
+
+crossing fingers, hope this works
