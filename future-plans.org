@@ -1,5 +1,5 @@
 
-(My) plans for dart-mode, roughly in order of priority:
+Plans for dart-mode, roughly in order of priority:
 
 1. new issues and pull requests as they come in, especially when of an
    urgent nature.
