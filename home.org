@@ -1,1 +1,6 @@
-Is home special?
+This is the wiki for dart-mode.
+
+Intended content for this wiki:
+
+- Plans for the future
+- Drafts of documentation
