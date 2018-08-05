@@ -3,9 +3,9 @@
 
 There are no plans to match =dartfmt= exactly.
 
-When code is for example deeply nested, `dartfmt` may be doing some
+When code is for example deeply nested, =dartfmt= may be doing some
 very interesting things (I think it is doing something like in the N
-queens problem), and we do not intend to reimplement `dartfmt` in
+queens problem), and we do not intend to reimplement =dartfmt= in
 elisp at this time.
 
 However, for all simple cases, including things like continued
