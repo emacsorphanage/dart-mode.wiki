@@ -11,16 +11,15 @@ git clone https://github.com/bradyt/dart-mode.git
 #+END_SRC
 
 #+BEGIN_SRC elisp
-(require 'package)
 (setq package-archives
       '(("gnu" . "https://elpa.gnu.org/packages/")
         ("melpa" . "https://melpa.org/packages/")))
 (package-initialize)
-(setq packages '(dash flycheck s))
-(unless (and (mapcar 'package-installed-p packages))
-  (package-refresh-contents)
-  (dolist (pkg packages)
-    (package-install pkg)))
+(let ((pkgs-to-install (seq-remove 'package-installed-p '(dash flycheck s))))
+  (when pkgs-to-install
+    (package-refresh-contents)
+    (dolist (pkg pkgs-to-install)
+      (package-install pkg))))
 
 (add-to-list 'load-path "~/.emacs.d/lisp/dart-mode/")
 (add-to-list 'auto-mode-alist '("\\.dart\\'" . dart-mode))
