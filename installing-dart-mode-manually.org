@@ -1,0 +1,28 @@
+
+If you would like to try a version other than that provided by melpa
+or melpa-stable (master and last tagged version respectively), you can
+clone the git repo. You'll also need to install =s=, =dash= and
+optionally =flycheck=. You can still do that with =package.el= and
+melpa/melpa-stable if you prefer.
+
+#+BEGIN_SRC sh
+cd ~/.emacs.d/lisp
+git clone https://github.com/bradyt/dart-mode.git
+#+END_SRC
+
+#+BEGIN_SRC elisp
+(require 'package)
+(setq package-archives
+      '(("gnu" . "https://elpa.gnu.org/packages/")
+        ("melpa" . "https://melpa.org/packages/")))
+(package-initialize)
+(setq packages '(dash flycheck s))
+(unless (and (mapcar 'package-installed-p packages))
+  (package-refresh-contents)
+  (dolist (pkg packages)
+    (package-install pkg)))
+
+(add-to-list 'load-path "~/.emacs.d/lisp/dart-mode/")
+(add-to-list 'auto-mode-alist '("\\.dart\\'" . dart-mode))
+(require 'dart-mode)
+#+END_SRC
