@@ -1,6 +1,6 @@
 
 There seems to be a number of issues for dart-mode in Windows. These
-are notes on setting dart-mode in Windows, for the purposes of
+are notes on setting up dart-mode in Windows, for the purposes of
 testing.
 
 Currently we install with chocolatey.
