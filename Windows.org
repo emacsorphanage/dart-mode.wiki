@@ -6,7 +6,7 @@ testing.
 Currently we install with chocolatey.
 
 #+BEGIN_SRC sh
-choco install emacs dart-sdk git
+choco install emacs dart-sdk diffutils git
 cd $env:appdata/.emacs.d/lisp
 git clone https://github.com/bradyt/dart-mode.git
 #+END_SRC
