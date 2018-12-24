@@ -1,2 +1,6 @@
-a sidebar
-1. * [[world][hello]]
+
+- [[./Home][Home]]
+  - [[./Installing][Installing]]
+  - [[./Formatting][Formatting]]
+  - [[./LSP][LSP]]
+  - [[./Indentation-and-Syntax-Highlighting][Indentation and Syntax Highlighting]]
