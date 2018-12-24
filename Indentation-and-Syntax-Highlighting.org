@@ -38,4 +38,5 @@ improve the logic to do some partial reverse parsing of the code.
 Someone else may have an easier time at this, but for me, I would like
 to get more testing in place, as well borrow an idea from cc-mode to
 have feedback on what the code thinks the surrounding syntax is at
-point, like cc-mode's =C-c C-s=.
+point, like cc-mode's =C-c C-s=. I had started on this some months
+ago, but have not cleaned up those commits for the master branch.
