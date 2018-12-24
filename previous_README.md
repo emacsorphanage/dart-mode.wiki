@@ -1,5 +1,4 @@
-NOTE: This previous README is archived here until
-time of arch
+Archived 2018-12-23.
 
 `dart-mode` is a major mode for editing Dart files in Emacs.
 
