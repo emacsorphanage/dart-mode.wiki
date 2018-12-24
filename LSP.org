@@ -5,11 +5,15 @@ and =dartanalyzer=).
 
 Install [[https://github.com/emacs-lsp/lsp-mode]].
 
+Add a hook.
+
 #+BEGIN_SRC elisp
 (add-hook 'dart-mode-hook 'lsp)
 #+END_SRC
 
 From [[https://github.com/emacs-lsp/lsp-mode/issues/576]].
+
+Help =lsp-mode= find your project root automatically.
 
 #+BEGIN_SRC elisp
 (with-eval-after-load "projectile"
