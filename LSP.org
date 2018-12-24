@@ -38,7 +38,7 @@ There is still a section of code in =dart-mode.el= that starts with
 Unfortunately, there have been some issues with it, and noone is
 stepping forward to fix them. In the meantime, I have taken a look at
 =lsp-mode=, and it seems to be doing very well for dart code.
-Therefore, I am at least temporarily, considering the previous
+Therefore I am, at least temporarily, considering the previous
 interface builtin to dart-mode, to be in status =wontfix=. Issues and
 fixes are still welcome, forking the existing code I think may be a
 good idea too.
