@@ -1,6 +1,6 @@
-This is the wiki for dart-mode.
+Welcome! This is the wiki for =dart-mode=.
 
-Intended content for this wiki:
+- [[./Syntax-Highlighting.org][Syntax Highlighting]]
+- [[./Indentation.org][Indentation]]
+- [[./LSP.org][LSP]]
 
-- Plans for the future
-- Drafts of documentation

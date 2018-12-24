@@ -1,29 +1,20 @@
-Install https://github.com/natebosch/dart_language_server.
-
-#+BEGIN_SRC sh
-pub global activate dart_language_server
-#+END_SRC
 
 Install https://github.com/emacs-lsp/lsp-mode.
 
 #+BEGIN_SRC elisp
-(when (equal system-type 'windows-nt)
-  (setq lsp-clients-dart-server-command
-        (expand-file-name "~/Pub/Cache/bin/dart_language_server")))
-(add-to-list 'load-path "~/.emacs.d/lisp/lsp-mode/")
-(require 'lsp)
-(require 'lsp-clients)
 (add-hook 'dart-mode-hook 'lsp)
 #+END_SRC
 
+From https://github.com/emacs-lsp/lsp-mode/issues/576.
+
 #+BEGIN_SRC elisp
-(let ((dls (expand-file-name "~/Pub/Cache/bin/dart_language_server")))
+(with-eval-after-load "projectile"
+  (add-to-list 'projectile-project-root-files-bottom-up "pubspec.yaml"))
 
-(file-executable-p (expand-file-name "~/Pub/Cache/bin/dart_language_server"))
-(file-executable-p (expand-file-name "~/Pub/Cache/bin/dart_language_server"))
-;; (executable-find "dart_language_server")
-;; (executable-find "pub")
-;; pub global activate dart_language_server
+(defun project-try-dart (dir)
+  (cons 'dart (or (locate-dominating-file dir "pubspec.yaml")
+                  dir)))
+(add-hook 'project-find-functions #'project-try-dart)
+
+(setq lsp-auto-guess-root t)
 #+END_SRC
-
-#+RESULTS:
