@@ -1,6 +1,7 @@
 Welcome! This is the wiki for =dart-mode=.
 
-- [[./Syntax-Highlighting.org][Syntax Highlighting]]
-- [[./Indentation.org][Indentation]]
-- [[./LSP.org][LSP]]
+- [[./dartfmt][dartfmt]]
+- [[./LSP][LSP]]
+- [[./Indentation][Indentation]]
+- [[./Syntax-Highlighting][Syntax Highlighting]]
 
