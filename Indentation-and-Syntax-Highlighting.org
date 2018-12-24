@@ -21,8 +21,9 @@ stopping point. But I believe the smart indentation is not up to what
 an Emacs user expects, so I hope we can find a much better state.
 
 Currently, the indentation function mostly uses a builtin function
-=syntax-ppss= to workout what indentation should be, based on relative
-depth of parens, or previous line if there was no change in depth.
+=syntax-ppss= to work out what indentation should be, based on
+relative depth of parens, or previous line if there was no change in
+depth.
 
 This was easy, and this is more or less where we've left off with the
 indentation logic. There are some additional ideas taken from the
