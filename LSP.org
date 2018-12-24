@@ -27,7 +27,7 @@ Help =lsp-mode= find your project root automatically.
 (setq lsp-auto-guess-root t)
 #+END_SRC
 
-What happened to =(setq dart-enable-analysis-server)=?!
+What happened to =(setq dart-enable-analysis-server t)=?!
 
 There is still a section of code in =dart-mode.el= that starts with
 
