@@ -1,11 +1,28 @@
+* Via melpa
 
-For now, we copy notes from previous README.md.
+#+BEGIN_SRC elisp
+(setq package-archives
+      '(("gnu" . "https://elpa.gnu.org/packages/")
+        ("melpa" . "https://melpa.org/packages/")))
+(package-initialize)
+(unless (package-installed-p 'dart-mode)
+  (package-refresh-contents)
+  (package-install 'dart-mode))
+#+END_SRC
 
-1. Add [Melpa](https://melpa.org/#/getting-started) to your
-   `package-archives` if you don't already have it.
+* Via git clone
 
-2.  Install dart-mode via:
-    ```
-    M-x package-refresh-contents [RET]
-    M-x package-install [RET] dart-mode
-    ```
+#+BEGIN_SRC sh
+mkdir -p ~/.emacs.d/lisp
+git clone https://github.com/bradyt/dart-mode.git ~/.emacs.d/lisp/dart-mode
+git clone https://github.com/magnars/dash.el.git  ~/.emacs.d/lisp/dash
+git clone https://github.com/magnars/s.el.git     ~/.emacs.d/lisp/s
+#+END_SRC
+
+#+BEGIN_SRC elisp
+(add-to-list 'load-path "/root/.emacs.d/lisp/dart-mode/")
+(add-to-list 'load-path "/root/.emacs.d/lisp/dash/")
+(add-to-list 'load-path "/root/.emacs.d/lisp/s/")
+(add-to-list 'auto-mode-alist '("\\.dart\\'" . dart-mode))
+(autoload 'dart-mode "dart-mode")
+#+END_SRC
