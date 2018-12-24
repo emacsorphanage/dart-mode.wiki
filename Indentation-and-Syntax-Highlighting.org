@@ -8,7 +8,7 @@ fix some number of these by removing the cc-mode framework in which
 these two feateres were implemented.
 
 The cc-mode framework was removed from dart-mode recently. In doing
-so, a number of regressions will have surface.
+so, a number of regressions will have surfaced.
 
 The syntax highlighting seems to have gotten back to a satisfactory
 state. We've used the font-lock framework, and only a few things were
@@ -34,8 +34,8 @@ If you want to return to the smart-indentation's guess, you can press
 =C-c C-i=.
 
 For us to improve indentation further, I expect we will have to
-improve the logic do some partial reverse parsing of the code. Someone
-else may have an easier time at this, but for me, I would like to get
-more testing in place, as well borrow an idea from cc-mode to have
-feedback on what the code thinks the surrounding syntax is at point,
-like cc-mode's =C-c C-s=.
+improve the logic to do some partial reverse parsing of the code.
+Someone else may have an easier time at this, but for me, I would like
+to get more testing in place, as well borrow an idea from cc-mode to
+have feedback on what the code thinks the surrounding syntax is at
+point, like cc-mode's =C-c C-s=.
