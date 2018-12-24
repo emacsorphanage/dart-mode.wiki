@@ -9,7 +9,8 @@ setting for convenience, so that your code is formatted on each save.
 (setq dart-format-on-save t)
 #+END_SRC
 
-* Ensure =dartfmt= is available
+* Troubleshooting
+** Ensure =dartfmt= is available
 
 Formatting is done by calling out to the =dartfmt= executable. You
 will want to make sure that =dart= or =flutter= are on your system
@@ -18,7 +19,7 @@ will want to make sure that =dart= or =flutter= are on your system
 If you're not able to do that, you can also set the path in your init,
 with, =dart-sdk-path= or =dart-formatter-command-override=.
 
-* Ensuring =diff= is available
+** Ensure =diff= is available
 
 Especially on Windows, you may have to add =diff= to your system and
 =PATH=.
