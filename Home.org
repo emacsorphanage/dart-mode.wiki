@@ -1,8 +1,7 @@
 Welcome! This is the wiki for =dart-mode=.
 
 - [[./Installing][Installing]]
-- [[./Formatting][Formatting]]
+- [[./Formatting][Formatting]] <-- considered a must
 - [[./LSP][LSP]]
-- [[./Indentation][Indentation]]
-- [[./Syntax-Highlighting][Syntax Highlighting]]
+- [[./Indentation-and-Syntax-Highlighting][Indentation and Syntax Highlighting]]
 
