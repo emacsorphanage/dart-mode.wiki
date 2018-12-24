@@ -1,0 +1,11 @@
+
+For now, we copy notes from previous README.md.
+
+1. Add [Melpa](https://melpa.org/#/getting-started) to your
+   `package-archives` if you don't already have it.
+
+2.  Install dart-mode via:
+    ```
+    M-x package-refresh-contents [RET]
+    M-x package-install [RET] dart-mode
+    ```
