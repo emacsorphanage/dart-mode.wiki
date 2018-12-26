@@ -1,7 +1,32 @@
 
-Analysis of your code is now provided by the excellent =lsp-mode= via
-the Language Server Protocol (as well as the =dart_language_server=,
-and =dartanalyzer=).
+Analysis of your code is now provided via the Language Server Protocol
+(as well as the =dart_language_server=, and =dartanalyzer=).
+
+There are currently two packages that provide this feature in Emacs,
+=eglot= (Emacs Polyglot) and =lsp-mode=.
+
+* =eglot=
+
+Requires =emacs-major-version= at least 26.
+
+Install https://github.com/joaotavora/eglot.
+
+Add a hook.
+
+#+BEGIN_SRC elisp
+(add-hook 'dart-mode-hook 'eglot-ensure)
+#+END_SRC
+
+#+BEGIN_SRC elisp
+(defun project-try-dart (dir)
+  (cons 'dart (or (locate-dominating-file dir "pubspec.yaml")
+                  dir)))
+(add-hook 'project-find-functions #'project-try-dart)
+(cl-defmethod project-roots ((project (head dart)))
+  (list (cdr project))))
+#+END_SRC
+
+* =lsp-mode=
 
 Install [[https://github.com/emacs-lsp/lsp-mode]].
 
@@ -23,11 +48,13 @@ Help =lsp-mode= find your project root automatically.
   (cons 'dart (or (locate-dominating-file dir "pubspec.yaml")
                   dir)))
 (add-hook 'project-find-functions #'project-try-dart)
+(cl-defmethod project-roots ((project (head dart)))
+  (list (cdr project))))
 
 (setq lsp-auto-guess-root t)
 #+END_SRC
 
-What happened to =(setq dart-enable-analysis-server t)=?!
+* What happened to =(setq dart-enable-analysis-server t)=?!
 
 There is still a section of code in =dart-mode.el= that starts with
 
