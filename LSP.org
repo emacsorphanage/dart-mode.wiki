@@ -28,7 +28,7 @@ for your dart file.
 
 Requires =emacs-major-version= at least 26.
 
-Install https://github.com/joaotavora/eglot.
+Install [[[[https://github.com/joaotavora/eglot]]]].
 
 Add a hook.
 
@@ -38,7 +38,7 @@ Add a hook.
 
 * =lsp-mode=
 
-Install [[https://github.com/emacs-lsp/lsp-mode]].
+Install [[[[https://github.com/emacs-lsp/lsp-mode]]]].
 
 Add a hook.
 
@@ -46,7 +46,7 @@ Add a hook.
 (add-hook 'dart-mode-hook 'lsp)
 #+END_SRC
 
-From [[https://github.com/emacs-lsp/lsp-mode/issues/576]].
+From [[[[https://github.com/emacs-lsp/lsp-mode/issues/576]]]].
 
 Help =lsp-mode= find your project root automatically.
 
