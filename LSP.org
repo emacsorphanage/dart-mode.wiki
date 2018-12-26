@@ -1,7 +1,42 @@
 
-Analysis of your code is now provided by the excellent =lsp-mode= via
-the Language Server Protocol (as well as the =dart_language_server=,
-and =dartanalyzer=).
+Analysis of your code is now provided via the Language Server Protocol
+(as well as the =dart_language_server=, and =dartanalyzer=).
+
+There are currently two packages that provide this feature in Emacs,
+=eglot= (Emacs Polyglot) and =lsp-mode=.
+
+* =project.el=
+
+=project.el= is currently used by both =eglot= and =lsp-mode=.
+
+The following snippet assists =project.el= in finding the project root
+for your dart file.
+
+#+BEGIN_SRC elisp
+(defun project-try-dart (dir)
+  (let ((project (or (locate-dominating-file dir "pubspec.yaml")
+                     (locate-dominating-file dir "BUILD"))))
+    (if project
+        (cons 'dart project)
+      (cons 'transient dir))))
+(add-hook 'project-find-functions #'project-try-dart)
+(cl-defmethod project-roots ((project (head dart)))
+  (list (cdr project)))
+#+END_SRC
+
+* =eglot=
+
+Requires =emacs-major-version= at least 26.
+
+Install https://github.com/joaotavora/eglot.
+
+Add a hook.
+
+#+BEGIN_SRC elisp
+(add-hook 'dart-mode-hook 'eglot-ensure)
+#+END_SRC
+
+* =lsp-mode=
 
 Install [[https://github.com/emacs-lsp/lsp-mode]].
 
@@ -17,17 +52,15 @@ Help =lsp-mode= find your project root automatically.
 
 #+BEGIN_SRC elisp
 (with-eval-after-load "projectile"
-  (add-to-list 'projectile-project-root-files-bottom-up "pubspec.yaml"))
-
-(defun project-try-dart (dir)
-  (cons 'dart (or (locate-dominating-file dir "pubspec.yaml")
-                  dir)))
-(add-hook 'project-find-functions #'project-try-dart)
+  (add-to-list 'projectile-project-root-files-bottom-up "pubspec.yaml")
+  (add-to-list 'projectile-project-root-files-bottom-up "BUILD"))
 
 (setq lsp-auto-guess-root t)
 #+END_SRC
 
-What happened to =(setq dart-enable-analysis-server t)=?!
+* What happened to =(setq dart-enable-analysis-server t)=?!
+
+We no longer recommend =(setq dart-enable-analysis-server t)=.
 
 There is still a section of code in =dart-mode.el= that starts with
 
@@ -35,10 +68,11 @@ There is still a section of code in =dart-mode.el= that starts with
 ;;; Dart analysis server
 #+END_SRC
 
-Unfortunately, there have been some issues with it, and noone is
-stepping forward to fix them. In the meantime, I have taken a look at
-=lsp-mode=, and it seems to be doing very well for dart code.
-Therefore, I am, at least temporarily, considering the previous
-interface builtin to dart-mode, to be in status =wontfix=. Issues and
-fixes are still welcome, forking the existing code I think may be a
-good idea too.
+Unfortunately, a number of issues have been arising with it, and the
+dart-mode project is not keeping up with them. We may in the future,
+but for now, consider it wontfix, or deprecated, or consider eglot or
+lsp-mode as workarounds. We might split that section out into another
+file or even repo at some point. Issues with the server are still
+welcome as informational, but they may be labelled and closed
+indefinitely to keep the issue tracker organized.
+
