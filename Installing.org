@@ -20,9 +20,9 @@ git clone https://github.com/magnars/s.el.git     ~/.emacs.d/lisp/s
 #+END_SRC
 
 #+BEGIN_SRC elisp
-(add-to-list 'load-path "/root/.emacs.d/lisp/dart-mode/")
-(add-to-list 'load-path "/root/.emacs.d/lisp/dash/")
-(add-to-list 'load-path "/root/.emacs.d/lisp/s/")
+(add-to-list 'load-path "~/.emacs.d/lisp/dart-mode/")
+(add-to-list 'load-path "~/.emacs.d/lisp/dash/")
+(add-to-list 'load-path "~/.emacs.d/lisp/s/")
 (add-to-list 'auto-mode-alist '("\\.dart\\'" . dart-mode))
 (autoload 'dart-mode "dart-mode")
 #+END_SRC
