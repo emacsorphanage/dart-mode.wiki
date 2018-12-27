@@ -29,7 +29,7 @@ One way to do this is install from
 something like the following to your init file. 
 
 #+BEGIN_SRC elisp
-(setq exec-path (append exec-path '("C:/Program Files (x86)/GnuWin32/bin")))`
+(setq exec-path (append exec-path '("C:/Program Files (x86)/GnuWin32/bin")))
 #+END_SRC
 
 On Windows, you may find this all easier via chocolatey, which is
