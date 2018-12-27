@@ -76,6 +76,6 @@ file or even repo at some point. Issues with the server are still
 welcome as informational, but they may be labelled and closed
 indefinitely to keep the issue tracker organized.
 
-The [[./previous_README.md]] is archived here, and still has the
+The [[previous_README]] is archived here, and still has the
 information about setting up the builtin support for the Dart analysis
 server.
