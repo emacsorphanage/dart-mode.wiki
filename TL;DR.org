@@ -1,12 +1,14 @@
 
 #+BEGIN_SRC elisp
+;; Installing
+(setq package-archives
+      '(("gnu" . "https://elpa.gnu.org/packages/")
+        ("melpa" . "https://melpa.org/packages/")))
+(package-initialize)
+(unless (package-installed-p 'dart-mode)
+  (package-refresh-contents)
+  (package-install 'dart-mode))
+
+;; Formatting
 (setq dart-format-on-save t)
-(when (featurep 'lsp)
-  (add-hook 'dart-mode-hook 'lsp))
-(with-eval-after-load "projectile"
-  (add-to-list 'projectile-project-root-files-bottom-up "pubspec.yaml"))
-(defun project-try-dart (dir)
-  (cons 'dart (or (locate-dominating-file dir "pubspec.yaml")
-(add-hook 'project-find-functions #'project-try-dart)
-(setq lsp-auto-guess-root t)
 #+END_SRC

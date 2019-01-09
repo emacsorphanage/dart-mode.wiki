@@ -30,6 +30,10 @@ Requires =emacs-major-version= at least 26.
 
 Install [[https://github.com/joaotavora/eglot]].
 
+#+BEGIN_SRC elisp
+(add-to-list 'eglot-server-programs '(dart-mode . ("dart_language_server")))
+#+END_SRC
+
 Try =M-x eglot RET=, or add a hook.
 
 #+BEGIN_SRC elisp
