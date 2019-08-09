@@ -4,7 +4,7 @@ On August 6th, 2019, dart-mode was split into two repos.
 =dart-mode.el= is now just basic indentation and sytnax highlighting.
 
 The features that required a dart server have been moved to
-https://github.com/bradyt/dart-server.
+[[https://github.com/bradyt/dart-server]].
 
 This includes the dart formatter. It should be enough to install the
 package and bind =C-c C-o= to =dart-format=.
@@ -18,7 +18,7 @@ For example, with
 
 The dart-server repo will hopefully be on melpa soon. You can check
 the status of the pull request at
-https://github.com/melpa/melpa/pull/6352.
+[[https://github.com/melpa/melpa/pull/6352]].
 
 *** Why was the project split?
 
