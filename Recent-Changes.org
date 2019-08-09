@@ -4,7 +4,7 @@ On August 6th, 2019, dart-mode was split into two repos.
 For now, melpa stable should have the combined mode, at
 [[https://stable.melpa.org/#/dart-mode]].
 
-=dart-mode.el= is now just basic indentation and sytnax highlighting.
+=dart-mode.el= is now just basic indentation and syntax highlighting.
 
 The features that required a dart server have been moved to
 [[https://github.com/bradyt/dart-server]].
