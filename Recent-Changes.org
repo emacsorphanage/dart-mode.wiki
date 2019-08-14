@@ -10,13 +10,13 @@ The features that required a dart server have been moved to
 [[https://github.com/bradyt/dart-server]].
 
 This includes the dart formatter. It should be enough to install the
-package and bind =C-c C-o= to =dart-format=.
+package and bind =C-c C-o= to =dart-server-format=.
 
 For example, with
 
 #+BEGIN_SRC elisp
 (with-eval-after-load "dart-mode"
-  (define-key dart-mode-map (kbd "C-c C-o") 'dart-format))
+  (define-key dart-mode-map (kbd "C-c C-o") 'dart-server-format))
 #+END_SRC
 
 The dart-server repo will hopefully be on melpa soon. You can check
