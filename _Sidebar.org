@@ -3,5 +3,6 @@
   - [[./Recent-Changes][Recent Changes]]
   - [[./Installing][Installing]]
   - [[./Formatting][Formatting]]
+  - [[./Old-Formatting-Notes][Old Formatting Notes]]
   - [[./LSP][LSP]]
   - [[./Indentation-and-Syntax-Highlighting][Indentation and Syntax Highlighting]]
