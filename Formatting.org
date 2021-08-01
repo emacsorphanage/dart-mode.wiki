@@ -1,3 +1,12 @@
+* Using Steve Purcell's reformatter
+
+Found at <https://github.com/purcell/emacs-reformatter>.
+
+#+begin_src elisp
+(reformatter-define dart-format
+  :program "dart"
+  :args '("format"))
+#+end_src
 
 * Using =dart-formatter=
 
