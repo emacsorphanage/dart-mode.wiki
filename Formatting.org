@@ -6,6 +6,12 @@ Found at <https://github.com/purcell/emacs-reformatter>.
 (reformatter-define dart-format
   :program "dart"
   :args '("format"))
+
+(with-eval-after-load "dart-mode"
+  (define-key dart-mode-map (kbd "C-c C-o") 'dart-format-buffer))
+
+;; (with-eval-after-load "dart-mode"
+;;   (bind-key "C-c C-o" 'dart-format-buffer dart-mode-map))
 #+end_src
 
 * Using =dart-formatter=
