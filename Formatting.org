@@ -16,6 +16,8 @@ Found at <https://github.com/purcell/emacs-reformatter>.
 
 * Using =dart-formatter=
 
+DEPRECATED: See notes on dart-server at "Recent changes"
+
 To format your dart file, you can call the command =dart-formatter=
 via the keybinding, =C-c C-o=. We recommend you use the following
 setting for convenience, so that your code is formatted on each save.
